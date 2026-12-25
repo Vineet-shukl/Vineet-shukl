@@ -7,7 +7,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=AI+engineer+who+ships+to+production+%F0%9F%9A%80;Gemini+API+%7C+Firebase+%7C+Google+Cloud+%E2%98%81%EF%B8%8F;Python+%7C+TypeScript+%7C+FastAPI+%F0%9F%90%8D;Open+to+internships+%26+collaborations+%F0%9F%8C%9F)](https://git.io/typing-svg)
 
 <p>
-  <a href="https://vineet-shukl.github.io/portfolio/">
+  <a href="https://vineetshukla.me/">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>&nbsp;
   <a href="https://www.linkedin.com/in/vineet-shukla-0b1b67313">
@@ -29,6 +29,8 @@
 ---
 
 ## About Me
+
+**Official portfolio of Vineet Shukla:** [vineetshukla.me](https://vineetshukla.me/) — data science, machine learning, NLP, cloud engineering, verified credentials and resume.
 
 AI/ML engineer based in India, focused on building production-grade applications with Google Cloud and the Gemini API. I write Python and TypeScript, deploy on Firebase and Cloud Run, and care about CI/CD from day one.
 
@@ -88,7 +90,7 @@ Current focus: applying to AI/ML and full-stack internships while deepening skil
 | 🧭 **AI Journey Hub** | Curated AI/ML learning roadmap with structured resources. | `TypeScript` `Next.js` `Vercel` | [Live ↗](https://aimlguide.vercel.app) |
 | 🎯 **Intervue** | Mock interview platform with AI-generated feedback. | `TypeScript` `React` `Vercel` | [Live ↗](https://intervue-grow.vercel.app) |
 | 🌐 **Group Hurricane** | Full-stack travel platform built during a hackathon. | `JavaScript` `Node.js` `Render` | [Live ↗](https://group-hurricane-3.onrender.com) |
-| 👤 **Portfolio** | Personal portfolio — responsive design, GitHub Pages. | `HTML` `CSS` `JS` | [Live ↗](https://vineet-shukl.github.io/portfolio/) |
+| 👤 **Portfolio** | Official portfolio — machine learning projects, experience, and verified credentials. | `Next.js` `TypeScript` `Tailwind CSS` | [Live ↗](https://vineetshukla.me/) |
 
 </div>
 
@@ -134,7 +136,7 @@ DevOps / CI-CD      ████████████░░░░░░░░
 
 <div align="center">
 
-*Available for AI/ML and full-stack internships* &nbsp;·&nbsp; 📍 India &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vineet-shukla-0b1b67313) &nbsp;·&nbsp; [Portfolio](https://vineet-shukl.github.io/portfolio/)
+*Available for AI/ML and full-stack internships* &nbsp;·&nbsp; 📍 India &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vineet-shukla-0b1b67313) &nbsp;·&nbsp; [Portfolio](https://vineetshukla.me/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=footer" width="100%"/>
 
