@@ -1,31 +1,40 @@
+<div align="center">
+
+![Vineet Shukla — developer, data science, machine learning and cloud engineering](./assets/profile-banner.svg)
+
+[Portfolio](https://vineetshukla.me/) · [LinkedIn](https://www.linkedin.com/in/vineet-shukla-0b1b67313) · [Hugging Face](https://huggingface.co/Pandaisop) · [Repositories](https://github.com/Vineet-shukl?tab=repositories)
+
+</div>
+
 # Hi, I'm Vineet Shukla 👋
 
-I'm a Computer Science & Engineering student at SRMCEM in Lucknow, India. I enjoy turning data and machine learning experiments into useful software, and figuring out what it takes to make an idea work beyond a notebook.
+I'm a Computer Science & Engineering student at SRMCEM in Lucknow, India. I enjoy taking machine learning experiments beyond the notebook, turning them into software people can actually use.
 
-Lately, I've been building and evaluating retrieval-augmented generation (RAG) for grounded portfolio responses, exploring NLP and making cloud deployments more reliable.
+Currently exploring RAG, NLP and dependable ML systems, including grounded responses for my portfolio.
 
-[Portfolio](https://vineetshukla.me/) · [LinkedIn](https://www.linkedin.com/in/vineet-shukla-0b1b67313) · [Hugging Face](https://huggingface.co/Pandaisop)
+## Selected work
 
-## What I'm building
+### 01 · KhetSathi 360 | खेतसाथी 360
+A multilingual farmer decision-support prototype built through the 1M1B Green Internship. It combines soil-based fertilizer and irrigation estimates, weather and regional market references.
 
-**KhetSathi 360 · खेतसाथी 360** — a farmer-first decision-support prototype developed through the 1M1B Green Internship. It helps farmers explore soil-based fertilizer and irrigation estimates, weather, and regional market references in a multilingual interface.
+**[Try KhetSathi](https://khetsathi.app/)** · [Source](https://github.com/Vineet-shukl/khetsathi-360) · [![KhetSathi CI status](https://github.com/Vineet-shukl/khetsathi-360/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Vineet-shukl/khetsathi-360/actions/workflows/ci.yml)
 
-[Try KhetSathi](https://khetsathi.app/) · [Explore the source](https://github.com/Vineet-shukl/khetsathi-360)
+### 02 · VoiceGuard
+An API exploring AI-generated speech detection using a neural classifier and audio-forensic features. [Source](https://github.com/Vineet-shukl/voice-detection-api) · [Demo](https://huggingface.co/spaces/Pandaisop/voice-detection-api)
 
-A couple of other projects I've enjoyed building:
+### 03 · VoterWise India
+A civic-information assistant built with Gemini and Firebase, combining rules, caching and rate limiting. [Source](https://github.com/Vineet-shukl/voter_assistant) · [Demo](https://voterwise-c0186.web.app/)
 
-- [VoterWise India](https://github.com/Vineet-shukl/voter_assistant) — civic-information assistant with Gemini and Firebase.
-- [VoiceGuard](https://github.com/Vineet-shukl/voice-detection-api) — an API exploring AI-generated speech detection.
+### 04 · India PM2.5 Predictor
+Historical air-pollution forecasting from Indian city-day data with a random forest and persistence baseline. [Source](https://github.com/Vineet-shukl/aqi-predictor)
 
-## My toolbox
+## My toolkit
 
-- **Languages & data:** Python, TypeScript, JavaScript, SQL, NumPy, Pandas, PostgreSQL
-- **ML & NLP:** PyTorch, TensorFlow, scikit-learn, Hugging Face, Gemini API
-- **Web & APIs:** FastAPI, React, Next.js, Django
-- **Cloud & DevOps:** AWS CloudFormation, Google Cloud, Firebase, Render, Supabase, Docker, GitHub Actions
+**Languages & data:** Python · TypeScript · JavaScript · SQL · NumPy · Pandas · PostgreSQL  
+**ML & NLP:** PyTorch · TensorFlow · scikit-learn · Hugging Face · Gemini API  
+**Web:** FastAPI · React · Next.js · Django  
+**Cloud:** AWS CloudFormation · Google Cloud · Firebase · Render · Supabase · Docker · GitHub Actions
 
 ## Beyond code
 
-I enjoy hands-on learning through hackathons and developer communities, including Google Build with AI and [GeeksforGeeks Campus Body, SRMCEM](https://gfgsrmcem.tech/).
-
-Always happy to connect with people building practical AI and software projects.
+I enjoy hackathons and developer communities, including Google Build with AI and [GeeksforGeeks Campus Body, SRMCEM](https://gfgsrmcem.tech/). Always happy to connect with people building practical AI and software.
