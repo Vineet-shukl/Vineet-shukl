@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Vineet Shukla — data, machine learning and cloud engineering</title>
+  <desc id="desc">A dark teal developer banner with a conceptual connected flow from data to model to application. The decorative lines gently animate when motion is allowed.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0c1824"/>
+      <stop offset=".65" stop-color="#132d34"/>
+      <stop offset="1" stop-color="#164b42"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" x2="1">
+      <stop stop-color="#5bc7af"/>
+      <stop offset="1" stop-color="#e6c575"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#c6efdf" opacity=".07"/>
+    </pattern>
+    <style>
+      .motion-line { stroke-dasharray: 7 12; }
+      @media (prefers-reduced-motion: no-preference) {
+        .motion-line { animation: travel 8s linear infinite; }
+        .node-glow { animation: breathe 5s ease-in-out infinite; }
+      }
+      @keyframes travel { to { stroke-dashoffset: -152; } }
+      @keyframes breathe { 0%, 100% { opacity:.22; } 50% { opacity:.62; } }
+      @media (prefers-reduced-motion: reduce) {
+        .motion-line,.node-glow { animation:none; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <path d="M0 280 Q310 230 520 320H0Z" fill="#80d7bd" opacity=".035"/>
+  <rect x="58" y="53" width="4" height="214" rx="2" fill="#65d4ae"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif">
+    <text x="82" y="76" font-size="16" font-weight="700" letter-spacing="4" fill="#9dddc8">DEVELOPER / LEARNER</text>
+    <text x="77" y="144" font-size="64" font-weight="700" letter-spacing="-1" fill="#f5f5ef">Vineet Shukla</text>
+    <text x="82" y="186" font-size="25" font-weight="500" fill="#b9d7d5">Data science · ML &amp; NLP · Cloud engineering</text>
+    <text x="82" y="222" font-size="19" fill="#e5ece7">Turning experiments into useful software.</text>
+    <rect x="82" y="244" width="278" height="32" rx="16" fill="#1b4544" stroke="#537e76"/>
+    <circle cx="100" cy="260" r="5" fill="#e6c575"/>
+    <text x="113" y="266" font-size="15" font-weight="600" fill="#e4f0ea">B.Tech CSE · Lucknow, India</text>
+  </g>
+  <g transform="translate(740 35)">
+    <rect x="2" y="2" width="400" height="249" rx="20" fill="#0e2229" fill-opacity=".8" stroke="#4f7774" stroke-opacity=".8"/>
+    <g font-family="DejaVu Sans,Arial,sans-serif">
+      <text x="22" y="34" font-size="12" fill="#a5d3c7" letter-spacing="2" font-weight="700">FROM IDEA TO APPLICATION</text>
+      <circle cx="360" cy="29" r="4" fill="#5eceab"/>
+      <path d="M47 84 H114 Q126 84 126 98 V142 Q126 156 140 156 H211 Q225 156 225 142 V104 Q225 90 239 90H331" fill="none" stroke="#345f60" stroke-width="3" stroke-linecap="round"/>
+      <path d="M47 84 H114 Q126 84 126 98 V142 Q126 156 140 156 H211 Q225 156 225 142 V104 Q225 90 239 90H331" fill="none" stroke="url(#trail)" stroke-width="2" stroke-linecap="round" class="motion-line"/>
+      <g transform="translate(24 62)">
+        <rect width="95" height="51" rx="9" fill="#183d43" stroke="#5e938a"/>
+        <path d="M17 17h19M17 24h14M17 31h17" stroke="#9ed8c7" stroke-width="2" stroke-linecap="round"/>
+        <text x="42" y="31" font-size="13" font-weight="700" fill="#edf6f1">DATA</text>
+      </g>
+      <g transform="translate(135 131)">
+        <rect width="113" height="51" rx="9" fill="#183d43" stroke="#5e938a"/>
+        <path d="M18 18l10 7-10 8m10-8 10-8m-10 8 10 8" stroke="#83d7bd" stroke-width="1.7" fill="none"/>
+        <circle cx="28" cy="25" r="3.2" fill="#e6c575"/>
+        <text x="47" y="31" font-size="13" font-weight="700" fill="#edf6f1">MODEL</text>
+      </g>
+      <g transform="translate(282 65)">
+        <rect width="96" height="51" rx="9" fill="#183d43" stroke="#5e938a"/>
+        <rect x="15" y="14" width="22" height="21" rx="3" fill="none" stroke="#9ed8c7" stroke-width="1.8"/>
+        <path d="M15 20h22M20 25h12" stroke="#9ed8c7" stroke-width="1.5"/>
+        <text x="46" y="31" font-size="13" font-weight="700" fill="#edf6f1">APP</text>
+      </g>
+      <circle cx="126" cy="123" r="10" fill="#64dab7" opacity=".22" class="node-glow"/>
+      <circle cx="126" cy="123" r="4" fill="#77e0bf"/>
+      <circle cx="225" cy="120" r="10" fill="#e6c575" opacity=".22" class="node-glow"/>
+      <circle cx="225" cy="120" r="4" fill="#e6c575"/>
+      <path d="M22 211H378" stroke="#36585b"/>
+      <text x="22" y="231" font-size="11" letter-spacing="1" fill="#a5d3c7">Design · Experiment · Test · Ship</text>
+    </g>
+  </g>
+</svg>
