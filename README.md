@@ -44,14 +44,14 @@ Python/FastAPI prototype exploring AI-generated speech detection through a neura
 
 | Area | Tools and technologies |
 | --- | --- |
-| Languages & data | Python, TypeScript, JavaScript, SQL |
-| ML & NLP | scikit-learn, Hugging Face, Gemini API, model evaluation |
+| Languages & data | Python, TypeScript, JavaScript, SQL, NumPy, Pandas, PostgreSQL |
+| ML & NLP | PyTorch, TensorFlow, scikit-learn, Hugging Face, Gemini API, model evaluation |
 | Web & APIs | FastAPI, React, Next.js, Django |
-| Cloud & deployment | Google Cloud, Firebase, Render, Supabase, Docker, GitHub Actions |
+| Cloud & deployment | AWS CloudFormation, Google Cloud, Firebase, Render, Supabase, Docker, GitHub Actions |
 
 ## Current focus
 
-- Retrieval-augmented generation (RAG): document retrieval, grounded responses and evaluation.
+- Retrieval-augmented generation (RAG): building and evaluating grounded portfolio responses.
 - Data science and ML engineering: reproducible experiments, useful metrics and deployment.
 - Lightweight, accessible software for real-world users.
 
