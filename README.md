@@ -28,6 +28,11 @@ A civic-information assistant built with Gemini and Firebase, combining rules, c
 ### 04 · India PM2.5 Predictor
 Historical air-pollution forecasting from Indian city-day data with a random forest and persistence baseline. [Source](https://github.com/Vineet-shukl/aqi-predictor)
 
+## Merged contributions
+
+- **Fin-Buddy** · I [built a voice assistant](https://github.com/yashraj-rastogi/Fin-Buddy/pull/1) that answers merchants’ questions using their store data. I also [fixed audio playback and language switching](https://github.com/yashraj-rastogi/Fin-Buddy/pull/3) so the controls and replies follow the merchant’s choice of Hindi or English.
+- **rustyfiles** · I reproduced a Microsoft Defender warning on Windows and [added the exact detection name to the README](https://github.com/gelenmedya/rustyfiles/pull/5386) so users can match it to the issue report.
+
 ## My toolkit
 
 **Languages & data:** Python · TypeScript · JavaScript · SQL · NumPy · Pandas · PostgreSQL  
